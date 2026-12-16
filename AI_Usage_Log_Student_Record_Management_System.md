@@ -39,9 +39,9 @@ ChatGPT was used to assist in improving the Student Record Management System, de
 
 | CGPA Range | Category | Recommendation |
 |---|---|---|
-| 9.00??10.00 | Excellent Performance | Maintain current study pattern. |
-| 7.50–8.99 | Good Performance | Continue working consistently. |
-| 6.00–7.49 | Needs Improvement | Focus on subjects with lower SGPA. |
+| 9.00-10.00 | Excellent Performance | Maintain current study pattern. |
+| 7.50â€“8.99 | Good Performance | Continue working consistently. |
+| 6.00â€“7.49 | Needs Improvement | Focus on subjects with lower SGPA. |
 | Below 6.00 | Requires Immediate Attention | Improve study routine and seek academic guidance. |
 
 ## 5. Verification and Modifications
